@@ -1,13 +1,6 @@
 # Thomas Amner
 
-I work in financial operations. I started building software to answer
-questions I kept running into at work and while studying for the CFA exams.
-
-One that keeps coming up is how to tell whether something happened when
-the confirmation never arrived. In [Black Box Spine](https://github.com/TAMNER/black-box-spine-showcase)
-I use a calendar booking to show how my OpenClaw assistant handles that
-problem. [Coffee Button](https://github.com/TAMNER/coffee-button) tackles
-a similar question when a phone goes offline.
+Finance & investments background - Now hooked on AI. Here's some cool stuff I built with my AI mates (procrastinating for the CFA exams): 
 
 ## Try a project
 
